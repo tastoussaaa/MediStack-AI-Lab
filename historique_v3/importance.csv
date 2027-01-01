@@ -1,0 +1,241 @@
+Dataset,Pli,Variable,Importance
+Pima,1,Pregnancies,-0.009578544061302726
+Pima,1,Glucose,0.17496322447778756
+Pima,1,BloodPressure,-0.031048447577621152
+Pima,1,SkinThickness,0.0006086771148324418
+Pima,1,Insulin,0.020277157891836744
+Pima,1,BMI,0.06232193732193728
+Pima,1,DiabetesPedigreeFunction,0.0
+Pima,1,Age,-0.004401289737271237
+Pima,2,Pregnancies,0.009440398507204647
+Pima,2,Glucose,0.08560351180749139
+Pima,2,BloodPressure,0.0
+Pima,2,SkinThickness,-0.01970361742056559
+Pima,2,Insulin,0.00697778339653075
+Pima,2,BMI,0.02131148410800991
+Pima,2,DiabetesPedigreeFunction,0.0
+Pima,2,Age,0.018489220056026212
+Pima,3,Pregnancies,-0.013358771439867967
+Pima,3,Glucose,0.2752907898726878
+Pima,3,BloodPressure,0.0
+Pima,3,SkinThickness,0.005925447101917706
+Pima,3,Insulin,0.0
+Pima,3,BMI,0.1058156595971722
+Pima,3,DiabetesPedigreeFunction,0.00826013253197718
+Pima,3,Age,-0.005009821914447839
+Pima,4,Pregnancies,0.027035505748377025
+Pima,4,Glucose,0.2883929943097497
+Pima,4,BloodPressure,-0.018020541549953323
+Pima,4,SkinThickness,0.03160478515877322
+Pima,4,Insulin,0.05487792476726664
+Pima,4,BMI,0.07517337031900136
+Pima,4,DiabetesPedigreeFunction,0.0006088383563630876
+Pima,4,Age,0.05261548132835262
+Pima,5,Pregnancies,0.01577557755775579
+Pima,5,Glucose,0.2067698142325066
+Pima,5,BloodPressure,0.012683984893334702
+Pima,5,SkinThickness,0.06927656516898784
+Pima,5,Insulin,0.027387845167495484
+Pima,5,BMI,0.05116336633663365
+Pima,5,DiabetesPedigreeFunction,0.010030488311232285
+Pima,5,Age,0.05934197111187711
+Early,1,Age,0.03193978686936435
+Early,1,Gender,0.06090617780758626
+Early,1,Polyuria,0.13154404999841374
+Early,1,Polydipsia,0.07995681986354868
+Early,1,sudden weight loss,0.019047619047619053
+Early,1,weakness,0.0
+Early,1,Polyphagia,0.004560697518444012
+Early,1,Genital thrush,0.004560697518444012
+Early,1,visual blurring,0.028443122503134743
+Early,1,Itching,0.013555406513153012
+Early,1,Irritability,-0.0003910743041178148
+Early,1,delayed healing,0.004560697518444012
+Early,1,partial paresis,0.009121395036888025
+Early,1,muscle stiffness,0.014090339136266894
+Early,1,Alopecia,0.018645204560697553
+Early,1,Obesity,0.0
+Early,2,Age,0.0
+Early,2,Gender,0.04223704223704224
+Early,2,Polyuria,0.05706970263932291
+Early,2,Polydipsia,0.09984204984204985
+Early,2,sudden weight loss,0.0
+Early,2,weakness,0.0
+Early,2,Polyphagia,0.0
+Early,2,Genital thrush,0.0
+Early,2,visual blurring,0.014572791970052271
+Early,2,Itching,0.0
+Early,2,Irritability,0.0
+Early,2,delayed healing,0.0
+Early,2,partial paresis,0.0004936443292608006
+Early,2,muscle stiffness,0.004204204204204198
+Early,2,Alopecia,-0.0043193878810317
+Early,2,Obesity,0.0
+Early,3,Age,0.018897414038078986
+Early,3,Gender,-0.0037707390648567354
+Early,3,Polyuria,0.06927841559158876
+Early,3,Polydipsia,0.06984408557163975
+Early,3,sudden weight loss,-0.0018089783372013946
+Early,3,weakness,-0.0051150895140665105
+Early,3,Polyphagia,-0.0051150895140665105
+Early,3,Genital thrush,0.0052677787532923554
+Early,3,visual blurring,0.0
+Early,3,Itching,0.014511476232283957
+Early,3,Irritability,0.010535557506584711
+Early,3,delayed healing,-0.0011285673689765963
+Early,3,partial paresis,-0.004682470002926542
+Early,3,muscle stiffness,0.0
+Early,3,Alopecia,0.011626568435593435
+Early,3,Obesity,-0.010230179028133021
+Early,4,Age,0.023728331912475104
+Early,4,Gender,0.024169070613319965
+Early,4,Polyuria,0.10540305010893247
+Early,4,Polydipsia,0.12509891035273793
+Early,4,sudden weight loss,0.00909755206430396
+Early,4,weakness,0.010242903131401823
+Early,4,Polyphagia,0.014066496163682829
+Early,4,Genital thrush,0.0
+Early,4,visual blurring,0.01918158567774934
+Early,4,Itching,0.02079619726678546
+Early,4,Irritability,0.005121451565700911
+Early,4,delayed healing,0.03663330133918363
+Early,4,partial paresis,0.023736451102179996
+Early,4,muscle stiffness,0.019607843137254905
+Early,4,Alopecia,0.010242903131401823
+Early,4,Obesity,0.0
+Early,5,Age,-0.050970672000173835
+Early,5,Gender,0.04653204565408253
+Early,5,Polyuria,0.006359025182554563
+Early,5,Polydipsia,0.04704977710618322
+Early,5,sudden weight loss,-0.0022408963585434094
+Early,5,weakness,0.0
+Early,5,Polyphagia,0.008525149190110826
+Early,5,Genital thrush,-0.015203182722364317
+Early,5,visual blurring,0.0
+Early,5,Itching,0.0
+Early,5,Irritability,0.003142126415783708
+Early,5,delayed healing,0.0
+Early,5,partial paresis,-0.010798522307473727
+Early,5,muscle stiffness,-0.0032191981270120276
+Early,5,Alopecia,0.023870417732310318
+Early,5,Obesity,0.0
+Kidney,1,age,0.0
+Kidney,1,bp,0.0
+Kidney,1,sg,0.07402114738706238
+Kidney,1,al,0.09343867677201008
+Kidney,1,su,0.01300906789708097
+Kidney,1,rbc,0.0
+Kidney,1,pc,0.0
+Kidney,1,pcc,0.0
+Kidney,1,ba,0.0
+Kidney,1,bgr,0.0
+Kidney,1,bu,0.0
+Kidney,1,sc,0.026017507518884393
+Kidney,1,sod,0.0
+Kidney,1,pot,0.0
+Kidney,1,hemo,0.0389693313222725
+Kidney,1,pcv,0.009966996699669975
+Kidney,1,wbcc,0.0
+Kidney,1,rbcc,0.0
+Kidney,1,htn,0.05349529093136921
+Kidney,1,dm,0.0876152432756206
+Kidney,1,cad,0.0
+Kidney,1,appet,0.016372225457839933
+Kidney,1,pe,0.009836277745421618
+Kidney,1,ane,0.0
+Kidney,2,age,-0.006734006734006703
+Kidney,2,bp,-0.010101010101010055
+Kidney,2,sg,0.11152772989056177
+Kidney,2,al,0.08470536146377128
+Kidney,2,su,0.05304430595940975
+Kidney,2,rbc,0.03210264465360568
+Kidney,2,pc,0.044541758133991194
+Kidney,2,pcc,0.0131333133313332
+Kidney,2,ba,0.016367636763676436
+Kidney,2,bgr,-0.010101010101010055
+Kidney,2,bu,-6.667333400004842e-05
+Kidney,2,sc,0.0
+Kidney,2,sod,0.0
+Kidney,2,pot,0.0
+Kidney,2,hemo,0.0
+Kidney,2,pcv,-0.0033670033670033517
+Kidney,2,wbcc,-0.010101010101010055
+Kidney,2,rbcc,0.0
+Kidney,2,htn,0.09651950406667394
+Kidney,2,dm,0.09529605362938702
+Kidney,2,cad,0.01953854208950312
+Kidney,2,appet,0.04417249417249421
+Kidney,2,pe,0.0380111797587526
+Kidney,2,ane,0.019601960196019674
+Kidney,3,age,0.0
+Kidney,3,bp,0.0
+Kidney,3,sg,0.0671927550254345
+Kidney,3,al,0.0853489018626633
+Kidney,3,su,0.0033003300330033034
+Kidney,3,rbc,0.0033003300330033034
+Kidney,3,pc,0.0033003300330033034
+Kidney,3,pcc,0.0
+Kidney,3,ba,0.0
+Kidney,3,bgr,0.0
+Kidney,3,bu,0.0033003300330033034
+Kidney,3,sc,0.016501650165016517
+Kidney,3,sod,0.0
+Kidney,3,pot,0.0
+Kidney,3,hemo,0.006667333400006655
+Kidney,3,pcv,0.0033003300330033034
+Kidney,3,wbcc,0.0
+Kidney,3,rbcc,0.0033670033670033517
+Kidney,3,htn,0.076057734314615
+Kidney,3,dm,0.08524732683754088
+Kidney,3,cad,0.0
+Kidney,3,appet,0.032810457516339854
+Kidney,3,pe,0.013136607778424922
+Kidney,3,ane,0.0
+Kidney,4,age,0.0
+Kidney,4,bp,-0.00990099009900991
+Kidney,4,sg,0.032170207311993305
+Kidney,4,al,0.01954630985657102
+Kidney,4,su,0.0
+Kidney,4,rbc,0.0
+Kidney,4,pc,0.0
+Kidney,4,pcc,0.0
+Kidney,4,ba,0.0
+Kidney,4,bgr,-0.0033003300330033034
+Kidney,4,bu,0.0
+Kidney,4,sc,0.01599141814633953
+Kidney,4,sod,-0.006600660066006607
+Kidney,4,pot,0.0
+Kidney,4,hemo,0.009836277745421618
+Kidney,4,pcv,-0.006600660066006607
+Kidney,4,wbcc,0.0
+Kidney,4,rbcc,-0.0033003300330033034
+Kidney,4,htn,0.0
+Kidney,4,dm,0.0
+Kidney,4,cad,0.0
+Kidney,4,appet,0.0
+Kidney,4,pe,0.0
+Kidney,4,ane,0.0
+Kidney,5,age,-0.00990099009900991
+Kidney,5,bp,-0.006600660066006607
+Kidney,5,sg,0.05849453347896072
+Kidney,5,al,0.02850127645859646
+Kidney,5,su,0.0032356176794150113
+Kidney,5,rbc,0.0
+Kidney,5,pc,0.0
+Kidney,5,pcc,0.0
+Kidney,5,ba,0.0
+Kidney,5,bgr,0.0031709053258267192
+Kidney,5,bu,0.0032356176794150113
+Kidney,5,sc,0.006471235358830023
+Kidney,5,sod,0.0
+Kidney,5,pot,-0.006600660066006607
+Kidney,5,hemo,0.035596820675785436
+Kidney,5,pcv,-6.471235358829208e-05
+Kidney,5,wbcc,-0.006600660066006607
+Kidney,5,rbcc,-0.0033650423865915955
+Kidney,5,htn,0.0032356176794150113
+Kidney,5,dm,0.006471235358830023
+Kidney,5,cad,0.0
+Kidney,5,appet,0.0032356176794150113
+Kidney,5,pe,0.0
+Kidney,5,ane,0.0

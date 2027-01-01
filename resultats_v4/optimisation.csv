@@ -1,0 +1,121 @@
+Dataset,Pli,Modele,Strategie,F1,Std,Gap,Parametres
+Pima,1,Decision Tree,GridSearch,0.6558433416030474,0.036374244000531936,0.06911312797053837,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Pima,1,Bagging,GridSearch,0.6176234034595585,0.05662384251532326,0.37003196590593634,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Pima,1,Random Forest,GridSearch,0.6261369509043927,0.022609730527696475,0.3738630490956073,"{'model__max_depth': None, 'model__n_estimators': 100}"
+Pima,1,AdaBoost,GridSearch,0.6217170651112219,0.03753571548594902,0.030955008035545184,"{'model__learning_rate': 0.1, 'model__n_estimators': 80}"
+Pima,1,XGBoost,GridSearch,0.6477285831567292,0.04328799904277368,0.17813493162170224,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Pima,1,Classical Stacking,GridSearch,0.6341437037484384,0.054240009281172716,0.17836536825025184,{'final_estimator__model__C': 1.0}
+Pima,1,Two-level Stacking,GridSearch,0.617551562490201,0.046452299132688446,0.18009614052253164,{'final_estimator__final_estimator__model__C': 0.1}
+Pima,1,Multi-level Stacking,GridSearch,0.6167590857640608,0.023999980951606163,0.17507694547971453,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Pima,2,Decision Tree,GridSearch,0.6669955858716266,0.013241904979003245,0.12353560049936352,"{'model__ccp_alpha': 0.01, 'model__criterion': 'entropy', 'model__max_depth': 7}"
+Pima,2,Bagging,GridSearch,0.665727982334614,0.051364373611181915,0.31067586839303707,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Pima,2,Random Forest,GridSearch,0.6788405103668262,0.04385512970770758,0.3205729793692441,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Pima,2,AdaBoost,GridSearch,0.640123834206026,0.0673147934544509,0.045646974621088576,"{'model__learning_rate': 0.1, 'model__n_estimators': 80}"
+Pima,2,XGBoost,GridSearch,0.6809707680584408,0.04912684860591913,0.15596109887342613,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Pima,2,Classical Stacking,GridSearch,0.6645858732052478,0.051933664592903286,0.1938279237469821,{'final_estimator__model__C': 1.0}
+Pima,2,Two-level Stacking,GridSearch,0.6695994729907773,0.05075599366217639,0.18699214689324695,{'final_estimator__final_estimator__model__C': 0.1}
+Pima,2,Multi-level Stacking,GridSearch,0.6633372577238672,0.05910735844740654,0.1921565598331857,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Pima,3,Decision Tree,GridSearch,0.6444350066202231,0.03935553947021165,0.04612563892029087,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Pima,3,Bagging,GridSearch,0.6002936881301497,0.05166609766629693,0.39737050064431656,"{'model__max_samples': 1.0, 'model__n_estimators': 30}"
+Pima,3,Random Forest,GridSearch,0.6048953607647811,0.04498557265226628,0.3951046392352189,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Pima,3,AdaBoost,GridSearch,0.5938545822343649,0.04601277951067542,0.09012829762676844,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Pima,3,XGBoost,GridSearch,0.6210939063879893,0.015867123134455548,0.17306845193347187,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Pima,3,Classical Stacking,GridSearch,0.6454905121571788,0.03275272103024176,0.08911394230265302,{'final_estimator__model__C': 1.0}
+Pima,3,Two-level Stacking,GridSearch,0.6267401760735094,0.023026071565043,0.09155211564726973,{'final_estimator__final_estimator__model__C': 1.0}
+Pima,3,Multi-level Stacking,GridSearch,0.6215258303340495,0.026404583582160152,0.12638798591690603,{'final_estimator__final_estimator__final_estimator__model__C': 1.0}
+Pima,4,Decision Tree,GridSearch,0.6456347325502817,0.044084076284429084,0.06267068223197947,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Pima,4,Bagging,GridSearch,0.6344497439086465,0.044141516862773,0.3626347745451336,"{'model__max_samples': 1.0, 'model__n_estimators': 30}"
+Pima,4,Random Forest,GridSearch,0.6248170381875936,0.04007943117297942,0.3751829618124064,"{'model__max_depth': None, 'model__n_estimators': 100}"
+Pima,4,AdaBoost,GridSearch,0.6408545848370203,0.024460929469659807,0.0484694054989534,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Pima,4,XGBoost,GridSearch,0.6444343763054448,0.01817110513680745,0.17965048823368412,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Pima,4,Classical Stacking,GridSearch,0.6305304919127269,0.028106704096305165,0.16821275177526818,{'final_estimator__model__C': 1.0}
+Pima,4,Two-level Stacking,GridSearch,0.6112807374059004,0.04516871835615599,0.1880656079734193,{'final_estimator__final_estimator__model__C': 0.1}
+Pima,4,Multi-level Stacking,GridSearch,0.6188900174137657,0.05383502763966274,0.16606788453592203,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Pima,5,Decision Tree,GridSearch,0.676556712809603,0.0201124703343088,0.03729267440389339,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Pima,5,Bagging,GridSearch,0.6783735706420969,0.041099387190994346,0.31052018342781185,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Pima,5,Random Forest,GridSearch,0.6486389100180807,0.060170123741787346,0.3513610899819193,"{'model__max_depth': None, 'model__n_estimators': 100}"
+Pima,5,AdaBoost,GridSearch,0.6342058279215383,0.06153323177898176,0.04314168961231157,"{'model__learning_rate': 1.0, 'model__n_estimators': 30}"
+Pima,5,XGBoost,GridSearch,0.6347299950169392,0.046869247226230606,0.2578754245115572,"{'model__max_depth': 2, 'model__n_estimators': 100}"
+Pima,5,Classical Stacking,GridSearch,0.6491736449204805,0.06699797606572384,0.15532106637725962,{'final_estimator__model__C': 1.0}
+Pima,5,Two-level Stacking,GridSearch,0.6460708898944193,0.06444965211752203,0.1831691113506444,{'final_estimator__final_estimator__model__C': 1.0}
+Pima,5,Multi-level Stacking,GridSearch,0.6421666600925263,0.05337410808627244,0.16638436376357724,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Early,1,Decision Tree,GridSearch,0.9175148505913153,0.025654307861479774,0.08248514940868468,"{'model__ccp_alpha': 0, 'model__criterion': 'entropy', 'model__max_depth': None}"
+Early,1,Bagging,GridSearch,0.9113588328413126,0.027008144093523662,0.08228138338447943,"{'model__max_samples': 0.7, 'model__n_estimators': 30}"
+Early,1,Random Forest,GridSearch,0.932015703594651,0.02951370328351749,0.06798429640534898,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Early,1,AdaBoost,GridSearch,0.9241761107750218,0.01654405641686101,0.014939662078891414,"{'model__learning_rate': 1.0, 'model__n_estimators': 30}"
+Early,1,XGBoost,GridSearch,0.9230444120941874,0.02292277347980216,0.06968274793353668,"{'model__max_depth': 2, 'model__n_estimators': 100}"
+Early,1,Classical Stacking,GridSearch,0.9279699545737282,0.023321589743454187,0.06123463036179844,{'final_estimator__model__C': 1.0}
+Early,1,Two-level Stacking,GridSearch,0.9320338152413624,0.023878593044294776,0.056289924082376985,{'final_estimator__final_estimator__model__C': 1.0}
+Early,1,Multi-level Stacking,GridSearch,0.9130395603182488,0.02577645677814481,0.06807623354903469,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Early,2,Decision Tree,GridSearch,0.9114764480802217,0.023092524557393693,0.05843558268448046,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Early,2,Bagging,GridSearch,0.9296362128437602,0.020122722802234583,0.06314820563453305,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Early,2,Random Forest,GridSearch,0.9391467760046333,0.022391920133300987,0.060853223995366745,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Early,2,AdaBoost,GridSearch,0.9058271203824741,0.03773623919385978,0.028285546305289344,"{'model__learning_rate': 1.0, 'model__n_estimators': 30}"
+Early,2,XGBoost,GridSearch,0.9071977638015374,0.032894381522713574,0.09280223619846262,"{'model__max_depth': 4, 'model__n_estimators': 50}"
+Early,2,Classical Stacking,GridSearch,0.9317809675704412,0.019769096161759883,0.054684434889801126,{'final_estimator__model__C': 0.1}
+Early,2,Two-level Stacking,GridSearch,0.9323756746771912,0.019210361159945507,0.05958421281210802,{'final_estimator__final_estimator__model__C': 1.0}
+Early,2,Multi-level Stacking,GridSearch,0.9397500428008903,0.01703489774708957,0.052209844688408946,{'final_estimator__final_estimator__final_estimator__model__C': 1.0}
+Early,3,Decision Tree,GridSearch,0.9181144781144781,0.017086870332286848,0.010431225005127498,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 3}"
+Early,3,Bagging,GridSearch,0.9317530565963945,0.020014412506245888,0.06644514160180359,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Early,3,Random Forest,GridSearch,0.9464204395630178,0.022072902195958158,0.0535795604369822,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Early,3,AdaBoost,GridSearch,0.9086270940444269,0.022135288569900245,0.042654692430184826,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Early,3,XGBoost,GridSearch,0.941697355078265,0.015069342062698027,0.05739766754616937,"{'model__max_depth': 4, 'model__n_estimators': 100}"
+Early,3,Classical Stacking,GridSearch,0.9496451393914912,0.02831979401561878,0.04586233058511624,{'final_estimator__model__C': 1.0}
+Early,3,Two-level Stacking,GridSearch,0.9461510792936576,0.029908405372528608,0.04845141330738423,{'final_estimator__final_estimator__model__C': 1.0}
+Early,3,Multi-level Stacking,GridSearch,0.9464280629668677,0.024978655365115482,0.048174429634174176,{'final_estimator__final_estimator__final_estimator__model__C': 1.0}
+Early,4,Decision Tree,GridSearch,0.9250198205370619,0.03616365428905587,0.03588754147027695,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Early,4,Bagging,GridSearch,0.9388539591080425,0.028285622442519115,0.06114604089195752,"{'model__max_samples': 1.0, 'model__n_estimators': 80}"
+Early,4,Random Forest,GridSearch,0.9353474656015491,0.023408350815804554,0.024762837479072375,"{'model__max_depth': 4, 'model__n_estimators': 50}"
+Early,4,AdaBoost,GridSearch,0.9106733683660797,0.032406732691902335,0.03709523912186308,"{'model__learning_rate': 1.0, 'model__n_estimators': 30}"
+Early,4,XGBoost,GridSearch,0.9352218839682862,0.021571789642444217,0.0620713002940354,"{'model__max_depth': 2, 'model__n_estimators': 100}"
+Early,4,Classical Stacking,GridSearch,0.9319640069549324,0.019947915232236105,0.05000049912722082,{'final_estimator__model__C': 0.1}
+Early,4,Two-level Stacking,GridSearch,0.9285090706300856,0.017493177505752584,0.05089404930400776,{'final_estimator__final_estimator__model__C': 0.1}
+Early,4,Multi-level Stacking,GridSearch,0.9207412183976237,0.025367257141509114,0.058669944804866425,{'final_estimator__final_estimator__final_estimator__model__C': 1.0}
+Early,5,Decision Tree,GridSearch,0.9228048850294117,0.017376585493595106,0.05453717731353591,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Early,5,Bagging,GridSearch,0.9406171272336685,0.02739885340806291,0.059382872766331474,"{'model__max_samples': 1.0, 'model__n_estimators': 80}"
+Early,5,Random Forest,GridSearch,0.9477979117071677,0.03560882573295785,0.05220208829283235,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Early,5,AdaBoost,GridSearch,0.936269553193328,0.03676610218469484,0.023314526982284645,"{'model__learning_rate': 1.0, 'model__n_estimators': 30}"
+Early,5,XGBoost,GridSearch,0.9527712773246011,0.020603033642526584,0.047228722675398904,"{'model__max_depth': 4, 'model__n_estimators': 100}"
+Early,5,Classical Stacking,GridSearch,0.9550195125071973,0.02925856087300826,0.03507443567498625,{'final_estimator__model__C': 0.1}
+Early,5,Two-level Stacking,GridSearch,0.9491415132592653,0.019612650492664238,0.04185737573817294,{'final_estimator__final_estimator__model__C': 1.0}
+Early,5,Multi-level Stacking,GridSearch,0.9557979117071677,0.020957621114178936,0.028792681029033096,{'final_estimator__final_estimator__final_estimator__model__C': 1.0}
+Kidney,1,Decision Tree,GridSearch,0.9729561593084284,0.024808160398157694,0.014036743917608563,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Kidney,1,Bagging,GridSearch,0.9729561593084284,0.024808160398157694,0.02704384069157162,"{'model__max_samples': 1.0, 'model__n_estimators': 30}"
+Kidney,1,Random Forest,GridSearch,0.9849992186279106,0.00935445683793773,0.0087663335092385,"{'model__max_depth': 4, 'model__n_estimators': 50}"
+Kidney,1,AdaBoost,GridSearch,0.9849984372558211,0.005001172287033805,0.015001562744178853,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Kidney,1,XGBoost,GridSearch,0.9771478716626396,0.01883333772213159,0.02285212833736039,"{'model__max_depth': 4, 'model__n_estimators': 50}"
+Kidney,1,Classical Stacking,GridSearch,0.9924675730582904,0.006151259653498601,0.007532426941709636,{'final_estimator__model__C': 0.1}
+Kidney,1,Two-level Stacking,GridSearch,0.9899984372558212,0.005002734420932484,0.010001562744178849,{'final_estimator__final_estimator__model__C': 0.1}
+Kidney,1,Multi-level Stacking,GridSearch,0.9924675730582904,0.006151259653498601,0.006278508446411868,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Kidney,2,Decision Tree,GridSearch,0.9801196071032441,0.009707401281699793,0.019880392896755916,"{'model__ccp_alpha': 0, 'model__criterion': 'gini', 'model__max_depth': 7}"
+Kidney,2,Bagging,GridSearch,0.9799304549520667,0.006064230633772843,0.020069545047933346,"{'model__max_samples': 1.0, 'model__n_estimators': 80}"
+Kidney,2,Random Forest,GridSearch,0.9900586600802717,0.009178172640906668,0.009941339919728343,"{'model__max_depth': None, 'model__n_estimators': 50}"
+Kidney,2,AdaBoost,GridSearch,0.9898710134997055,0.009561661789022985,0.010128986500294479,"{'model__learning_rate': 1.0, 'model__n_estimators': 30}"
+Kidney,2,XGBoost,GridSearch,0.9799296735799772,0.012905414066032564,0.02007032642002282,"{'model__max_depth': 4, 'model__n_estimators': 50}"
+Kidney,2,Classical Stacking,GridSearch,0.9951219512195122,0.009756097560975618,0.004878048780487809,{'final_estimator__model__C': 0.1}
+Kidney,2,Two-level Stacking,GridSearch,0.9925903056498919,0.009804048939747234,0.007409694350108076,{'final_estimator__final_estimator__model__C': 0.1}
+Kidney,2,Multi-level Stacking,GridSearch,0.9925903056498919,0.009804048939747234,0.007409694350108076,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Kidney,3,Decision Tree,GridSearch,0.9801104522674347,0.00957913824016961,0.01988954773256535,"{'model__ccp_alpha': 0, 'model__criterion': 'entropy', 'model__max_depth': 7}"
+Kidney,3,Bagging,GridSearch,0.9828297444176212,0.012228553632798662,0.016547202622877344,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Kidney,3,Random Forest,GridSearch,0.9899992186279107,0.009354874475573354,0.010000781372089262,"{'model__max_depth': None, 'model__n_estimators': 100}"
+Kidney,3,AdaBoost,GridSearch,0.9899992186279107,0.009354874475573354,0.010000781372089262,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Kidney,3,XGBoost,GridSearch,0.9850586600802718,0.009210073497481158,0.014941339919728236,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Kidney,3,Classical Stacking,GridSearch,0.9949992186279106,0.006125478771053541,0.005000781372089369,{'final_estimator__model__C': 0.1}
+Kidney,3,Two-level Stacking,GridSearch,0.9949992186279106,0.006125478771053541,0.005000781372089369,{'final_estimator__final_estimator__model__C': 0.1}
+Kidney,3,Multi-level Stacking,GridSearch,0.9897386564053232,0.015125491630749615,0.009634384347027902,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Kidney,4,Decision Tree,GridSearch,0.9724530057914228,0.014517998955157051,0.027546994208577202,"{'model__ccp_alpha': 0, 'model__criterion': 'entropy', 'model__max_depth': 7}"
+Kidney,4,Bagging,GridSearch,0.9773964051606328,0.01701491153829451,0.019488330041859347,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Kidney,4,Random Forest,GridSearch,0.9874026590693259,0.011326190829942804,0.012597340930674106,"{'model__max_depth': None, 'model__n_estimators': 100}"
+Kidney,4,AdaBoost,GridSearch,0.9924675730582904,0.006151259653498601,0.007532426941709636,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Kidney,4,XGBoost,GridSearch,0.9847378750332336,0.012793455961731598,0.015262124966766377,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Kidney,4,Classical Stacking,GridSearch,0.9975308641975309,0.004938271604938293,0.0024691358024691024,{'final_estimator__model__C': 0.1}
+Kidney,4,Two-level Stacking,GridSearch,0.9975308641975309,0.004938271604938293,0.0024691358024691024,{'final_estimator__final_estimator__model__C': 0.1}
+Kidney,4,Multi-level Stacking,GridSearch,0.9975308641975309,0.004938271604938293,0.0024691358024691024,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}
+Kidney,5,Decision Tree,GridSearch,0.9775162969306633,0.014412602411504776,0.009372112845857705,"{'model__ccp_alpha': 0.01, 'model__criterion': 'gini', 'model__max_depth': 3}"
+Kidney,5,Bagging,GridSearch,0.9772744539411207,0.016643845491665078,0.020860257074533095,"{'model__max_samples': 0.7, 'model__n_estimators': 80}"
+Kidney,5,Random Forest,GridSearch,0.9951219512195122,0.009756097560975618,0.004878048780487809,"{'model__max_depth': None, 'model__n_estimators': 100}"
+Kidney,5,AdaBoost,GridSearch,0.9874621005216868,0.011194483544650155,0.012537899478313186,"{'model__learning_rate': 1.0, 'model__n_estimators': 80}"
+Kidney,5,XGBoost,GridSearch,0.9822015382990994,0.01540378236587135,0.017798461700900603,"{'model__max_depth': 2, 'model__n_estimators': 50}"
+Kidney,5,Classical Stacking,GridSearch,0.9975308641975309,0.004938271604938294,0.0024691358024691024,{'final_estimator__model__C': 1.0}
+Kidney,5,Two-level Stacking,GridSearch,0.9951219512195122,0.009756097560975618,0.004878048780487809,{'final_estimator__final_estimator__model__C': 0.1}
+Kidney,5,Multi-level Stacking,GridSearch,0.9951219512195122,0.009756097560975618,0.004878048780487809,{'final_estimator__final_estimator__final_estimator__model__C': 0.1}

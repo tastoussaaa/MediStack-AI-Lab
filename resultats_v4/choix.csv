@@ -1,0 +1,16 @@
+Dataset,Pli,Configuration,Modeles,Seuil
+Pima,1,"{'impute': 'knn', 'clip': False, 'log': True, 'scale': 'standard', 'encode': 'onehot', 'engineer': False, 'select': 'mi', 'pca': 0, 'balance': 'smote'}","['nb', 'rf', 'ada']",0.375
+Pima,2,"{'impute': 'median', 'clip': False, 'log': True, 'scale': 'robust', 'encode': 'onehot', 'engineer': False, 'select': 'anova', 'pca': 0, 'balance': 'ros'}","['rf', 'lr', 'knn']",0.15
+Pima,3,"{'impute': 'knn', 'clip': False, 'log': True, 'scale': 'robust', 'encode': 'onehot', 'engineer': False, 'select': 'rfe', 'pca': 0.9, 'balance': 'smote'}","['nb', 'rf', 'lr']",0.32499999999999996
+Pima,4,"{'impute': 'median', 'clip': False, 'log': False, 'scale': 'standard', 'encode': 'onehot', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'ros'}","['lr', 'knn', 'rf']",0.39999999999999997
+Pima,5,"{'impute': 'knn', 'clip': True, 'log': True, 'scale': 'none', 'encode': 'onehot', 'engineer': True, 'select': 'rfe', 'pca': 0, 'balance': 'smote'}","['rf', 'nb', 'ada']",0.27499999999999997
+Early,1,"{'impute': 'median', 'clip': False, 'log': True, 'scale': 'none', 'encode': 'ordinal', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'nb', 'xgb']",0.32499999999999996
+Early,2,"{'impute': 'median', 'clip': False, 'log': False, 'scale': 'none', 'encode': 'onehot', 'engineer': False, 'select': 'anova', 'pca': 0, 'balance': 'none'}","['xgb', 'dt', 'rf']",0.85
+Early,3,"{'impute': 'median', 'clip': False, 'log': False, 'scale': 'minmax', 'encode': 'onehot', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'xgb', 'knn']",0.625
+Early,4,"{'impute': 'median', 'clip': False, 'log': True, 'scale': 'standard', 'encode': 'ordinal', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'knn', 'lr']",0.7
+Early,5,"{'impute': 'median', 'clip': False, 'log': False, 'scale': 'minmax', 'encode': 'ordinal', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'lr', 'dt']",0.7
+Kidney,1,"{'impute': 'knn', 'clip': False, 'log': False, 'scale': 'standard', 'encode': 'ordinal', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'lr', 'nb']",0.19999999999999998
+Kidney,2,"{'impute': 'knn', 'clip': True, 'log': True, 'scale': 'none', 'encode': 'onehot', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'nb', 'ada']",0.15
+Kidney,3,"{'impute': 'mean', 'clip': False, 'log': False, 'scale': 'standard', 'encode': 'onehot', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'lr', 'nb']",0.39999999999999997
+Kidney,4,"{'impute': 'median', 'clip': True, 'log': True, 'scale': 'standard', 'encode': 'ordinal', 'engineer': False, 'select': 'anova', 'pca': 0, 'balance': 'none'}","['lr', 'rf', 'ada']",0.5249999999999999
+Kidney,5,"{'impute': 'median', 'clip': False, 'log': False, 'scale': 'standard', 'encode': 'ordinal', 'engineer': False, 'select': 'none', 'pca': 0, 'balance': 'none'}","['rf', 'ada', 'lr']",0.175

@@ -1,0 +1,4 @@
+Dataset,Initial,Variables,Manquants,Doublons,Profils contradictoires,Final
+Pima,768,8,652,0,0,768
+Early,520,16,0,269,0,251
+Kidney,400,24,1012,0,0,400

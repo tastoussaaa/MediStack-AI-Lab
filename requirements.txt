@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn>=1.4
+imbalanced-learn
+xgboost
+joblib
+notebook
+ipykernel
+
+streamlit>=1.35
